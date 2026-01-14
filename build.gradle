@@ -16,8 +16,7 @@ dependencies {
 
 java {
 	toolchain {
-		languageVersion = JavaLanguageVersion.of(17) // Use Java 17+ for modern features
-	}
+		languageVersion = JavaLanguageVersion.of(11) // Use Java 11
 }
 
 
